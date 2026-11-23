@@ -169,6 +169,14 @@ export const SOURCES: Record<string, Source> = {
     type: "Regulatory",
     note: "Approval of the first oral GLP-1 for weight management; OASIS 4 showed 16.6% mean weight loss in adherent participants vs 2.7% on placebo over 64 weeks.",
   },
+  "wegovy-pricing-2026": {
+    citation:
+      "Novo Nordisk. NovoCare Pharmacy self-pay pricing for Wegovy (injection and oral), 2026.",
+    publisher: "Novo Nordisk (NovoCare)",
+    url: "https://www.novocare.com/semaglutide/wegovy.html",
+    type: "Policy analysis",
+    note: "NovoCare self-pay (late 2026): Wegovy injection ~$349/month all doses (intro ~$199 for first fills); oral Wegovy ~$149–$299/month by dose. Retail list ~$1,349/month. Confirm current pricing directly.",
+  },
   "triumph-phase3": {
     citation:
       "Eli Lilly. Retatrutide (triple hormone-receptor agonist) phase 3 TRIUMPH program topline results (2025–2026).",
