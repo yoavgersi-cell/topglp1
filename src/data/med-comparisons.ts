@@ -7,6 +7,11 @@
 // every clinical claim cited to NEJM or the FDA via `sources`.
 // ─────────────────────────────────────────────────────────────────────────────
 
+import type { Block } from "./glp1-weight-loss-guide";
+
+/** A verified data-visualization block (the "chart" variant of the pillar Block union). */
+export type MedChart = Extract<Block, { type: "chart" }>;
+
 export interface MedSpecRow {
   label: string;
   a: string;
@@ -36,6 +41,8 @@ export interface MedComparison {
   chooseB: string;
   specRows: MedSpecRow[];
   efficacy: string[];
+  /** Optional verified data chart, rendered under the efficacy section. */
+  chart?: MedChart;
   safety: string;
   cost: string;
   faqs: MedFaq[];
@@ -132,6 +139,74 @@ export const MED_COMPARISONS: MedComparison[] = [
       },
     ],
     sources: ["step-1", "select"],
+  },
+  {
+    slug: "mounjaro-vs-zepbound",
+    title: "Mounjaro vs Zepbound",
+    description:
+      "Mounjaro and Zepbound are the same drug — tirzepatide. Here's what actually differs: what each is FDA-approved for, the cash price, and which one you should be prescribed.",
+    intro:
+      "If you've seen both names and wondered whether they're different drugs, here's the short answer: Mounjaro and Zepbound are the identical molecule — tirzepatide — made by the same manufacturer, Eli Lilly. What differs is what each is FDA-approved to treat, and what each costs. That distinction decides which one you should actually be prescribed, and whether insurance is likely to help.",
+    aName: "Mounjaro",
+    bName: "Zepbound",
+    aMedSlug: "tirzepatide",
+    bMedSlug: "tirzepatide",
+    winner: "b",
+    winnerReason:
+      "For weight loss specifically, Zepbound is the right product — it's the version of tirzepatide FDA-approved for chronic weight management (and for obstructive sleep apnea in adults with obesity). Mounjaro is the same molecule approved for type 2 diabetes.",
+    chooseA: "you have type 2 diabetes — Mounjaro is the approved option and far more likely to be covered by insurance.",
+    chooseB: "your goal is weight loss (or you have obesity with sleep apnea) — Zepbound is the on-label product, with a self-pay vial option.",
+    specRows: [
+      { label: "Active molecule", a: "Tirzepatide", b: "Tirzepatide" },
+      { label: "Maker", a: "Eli Lilly", b: "Eli Lilly" },
+      { label: "FDA-approved for", a: "Type 2 diabetes (+ CV-risk reduction, 2026)", b: "Chronic weight management; obstructive sleep apnea" },
+      { label: "Route & doses", a: "Weekly injection, 2.5–15 mg", b: "Weekly injection, 2.5–15 mg" },
+      { label: "Avg. weight loss", a: "Significant, but dosed for glucose", b: "~15–20.9% by dose (SURMOUNT-1)" },
+      { label: "Self-pay (LillyDirect)", a: "~$499/mo reported", b: "~$299–$499/mo by dose (vials)" },
+      { label: "Insurance coverage", a: "Often covered (diabetes)", b: "Often excluded (weight loss)" },
+    ],
+    efficacy: [
+      "Because Mounjaro and Zepbound are the same molecule, the biology — and the weight loss — is identical at the same dose. The difference is which trials and indications each brand carries. Zepbound's weight-loss evidence comes from the SURMOUNT program: in SURMOUNT-1, tirzepatide produced about 15%, 19.5% and up to ~20.9% average weight loss at the 5, 10 and 15 mg doses over 72 weeks. Mounjaro was studied and approved first for type 2 diabetes (the SURPASS program), where it drives large improvements in blood sugar alongside meaningful weight loss.",
+      "So if your goal is weight loss, the weight you can expect from Mounjaro at a given dose is the same as Zepbound at that dose — but Zepbound is the on-label, purpose-approved product for it, which matters for both appropriate dosing and (occasionally) coverage. In 2026 Mounjaro's label was also expanded to reduce cardiovascular risk in adults with type 2 diabetes, a diabetes-specific benefit Zepbound doesn't carry.",
+    ],
+    chart: {
+      type: "chart",
+      title: "Tirzepatide weight loss by dose (the molecule in both brands)",
+      caption: "Source: SURMOUNT-1 (Jastreboff et al., NEJM 2022), 72 weeks. Same molecule, so the same results apply whether it's labeled Mounjaro or Zepbound at that dose.",
+      unit: "%",
+      max: 25,
+      groups: ["Mean weight loss"],
+      rows: [
+        { label: "5 mg", values: [15] },
+        { label: "10 mg", values: [19.5] },
+        { label: "15 mg", values: [20.9] },
+        { label: "Placebo", values: [3.1] },
+      ],
+      alt: "Bar chart of tirzepatide mean weight loss by dose in SURMOUNT-1 over 72 weeks: about 15% at 5 mg, 19.5% at 10 mg, and 20.9% at 15 mg, versus 3.1% on placebo. The same results apply to Mounjaro or Zepbound at the same dose because they are the same molecule.",
+    },
+    safety:
+      "Identical — they're the same drug. Side effects are mostly gastrointestinal (nausea, diarrhea, constipation, vomiting), worst during dose escalation and usually easing with time, plus the class warnings: pancreatitis, gallbladder problems, and a boxed warning for thyroid C-cell tumors. Neither is appropriate for anyone with a personal or family history of medullary thyroid carcinoma or MEN 2.",
+    cost:
+      "Both are branded and expensive at list (~$1,000+/month). Eli Lilly's LillyDirect self-pay program has narrowed the gap: Zepbound single-dose vials are reported from about $299/month (2.5 mg) to $449–$499/month at higher doses, while Mounjaro self-pay is reported around $499/month. Coverage is more common for Mounjaro (diabetes) than Zepbound (weight loss). Confirm current pricing with Lilly directly, and see our compounded-tirzepatide options if cost is the barrier.",
+    faqs: [
+      {
+        q: "Are Mounjaro and Zepbound the same thing?",
+        a: "Chemically, yes — both are tirzepatide, made by Eli Lilly. They differ in what the FDA approved each for: Mounjaro for type 2 diabetes, Zepbound for chronic weight management (and obstructive sleep apnea in adults with obesity).",
+      },
+      {
+        q: "Which is better for weight loss, Mounjaro or Zepbound?",
+        a: "Zepbound — it's the version of tirzepatide FDA-approved for weight management. At the same dose the weight loss is identical because it's the same molecule, but Zepbound is the on-label product for weight loss, which matters for appropriate prescribing and sometimes coverage.",
+      },
+      {
+        q: "Can I use Mounjaro for weight loss?",
+        a: "People are sometimes prescribed Mounjaro off-label for weight loss, and the molecule works the same way. But Zepbound is the on-label, purpose-approved tirzepatide for weight management, and using the right product can matter for dosing guidance and insurance.",
+      },
+      {
+        q: "Is Mounjaro or Zepbound cheaper?",
+        a: "It depends on coverage. Without insurance, Zepbound's lower-dose self-pay vials (reported from ~$299/month) can be cheaper than Mounjaro (reported ~$499/month) through LillyDirect, but Mounjaro is more often covered because it's a diabetes drug. Confirm current prices with Lilly directly.",
+      },
+    ],
+    sources: ["surmount-1", "mounjaro-2026", "lilly-direct-pricing"],
   },
   {
     slug: "zepbound-vs-wegovy",

@@ -11,6 +11,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 import { MedicalDisclaimer } from "@/components/medical-disclaimer";
 import { MedicalSources } from "@/components/medical-sources";
 import { Faq } from "@/components/faq";
+import { DataChart } from "@/components/data-chart";
 import { CONTENT_REVIEWED } from "@/lib/site";
 import { pageMetadata, breadcrumbSchema, faqSchema, articleSchema } from "@/lib/seo";
 import { ArticleLayout, DefaultAside } from "@/components/article-layout";
@@ -151,6 +152,7 @@ export default async function MedComparisonPage({ params }: { params: Promise<{ 
             <p key={i}>{p}</p>
           ))}
         </div>
+        {c.chart && <DataChart block={c.chart} />}
       </section>
 
       {/* Safety */}

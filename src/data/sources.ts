@@ -97,6 +97,14 @@ export const SOURCES: Record<string, Source> = {
     type: "Policy analysis",
     note: "About 11% of U.S. adults reported currently using a GLP-1 for weight loss in 2026, up from 3% in 2024.",
   },
+  "mounjaro-2026": {
+    citation:
+      "Mounjaro (tirzepatide) FDA approval history and prescribing information; Eli Lilly LillyDirect self-pay pricing. 2026.",
+    publisher: "Drugs.com / Eli Lilly (LillyDirect)",
+    url: "https://www.drugs.com/history/mounjaro.html",
+    type: "Policy analysis",
+    note: "Mounjaro (tirzepatide) is FDA-approved for type 2 diabetes (2022); in 2026 its label was expanded to reduce cardiovascular risk in adults with type 2 diabetes (SURPASS-CVOT). Lilly reports Mounjaro self-pay around $499/month; retail list ~$1,000+/month. Confirm current pricing directly.",
+  },
   "lilly-direct-pricing": {
     citation:
       "Eli Lilly. LillyDirect self-pay pricing for Zepbound (tirzepatide). Lilly, 2026.",
