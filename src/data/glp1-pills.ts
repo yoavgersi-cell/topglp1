@@ -23,7 +23,7 @@ export type { Block, GuideSection };
 
 // This article was researched and reviewed on its own date, independent of the
 // site-wide CONTENT_REVIEWED constant, because it is a newly published pillar.
-export const PILLS_REVIEWED = "2026-10-24";
+export const PILLS_REVIEWED = "2026-11-28";
 
 export const PILLS_META = {
   path: "/glp1-pills",
@@ -329,6 +329,80 @@ export const PILLS_SECTIONS: GuideSection[] = [
   },
 
   {
+    id: "wegovy-pill",
+    heading: "The Wegovy pill: cost, dosage and how to take it",
+    summary:
+      "The Wegovy pill is oral semaglutide at a 25 mg maintenance dose, taken once daily on an empty stomach. Through NovoCare self-pay it runs about $149–$299 a month by strength (vs ~$349 for the injection and a ~$1,349 list price), and you titrate up over 90 days — 1.5 mg, then 4 mg, then 9 mg, then 25 mg — before reaching the full dose.",
+    blocks: [
+      {
+        type: "p",
+        text: "Searches for the \"Wegovy pill\" specifically — its cost, its dosage, and how it stacks up against the familiar injection — have climbed fast since the tablet's approval. Here is the focused answer, pulled together in one place, with the numbers traced to Novo Nordisk and the FDA label.",
+      },
+      {
+        type: "h3",
+        text: "How much the Wegovy pill costs",
+      },
+      {
+        type: "p",
+        text: "Through Novo Nordisk's **NovoCare** self-pay pharmacy in 2026, the oral Wegovy tablet is priced by strength — roughly **$149, $199 and $299 a month** depending on dose — compared with about **$349 a month** self-pay for the Wegovy injection (all doses) and a retail list price around **$1,349 a month**. So the pill's lower strengths are actually the cheapest branded way onto semaglutide, though the exact figure depends on your dose and any promotional terms.",
+      },
+      {
+        type: "chart",
+        title: "Wegovy pill vs injection: self-pay monthly cost (2026)",
+        caption: "Source: Novo Nordisk / NovoCare self-pay, 2026. Oral prices vary by strength; the injection is one self-pay price across doses. List price is retail before any discount. Confirm current pricing directly.",
+        prefix: "$",
+        unit: "",
+        max: 1400,
+        groups: ["Approx. monthly cost"],
+        rows: [
+          { label: "Pill (low dose)", values: [149] },
+          { label: "Pill (mid dose)", values: [199] },
+          { label: "Pill (high dose)", values: [299] },
+          { label: "Injection", values: [349] },
+          { label: "Retail list", values: [1349] },
+        ],
+        alt: "Bar chart of Wegovy self-pay monthly cost in 2026: the oral pill runs about $149 at low dose, $199 mid, and $299 at high dose, versus about $349 for the injection and about $1,349 retail list. The pill's lower strengths are the cheapest branded route.",
+      },
+      {
+        type: "h3",
+        text: "Wegovy pill dosage: the 90-day climb to 25 mg",
+      },
+      {
+        type: "p",
+        text: "The Wegovy tablet comes in **1.5, 4, 9 and 25 mg** strengths, and — like the injection — you start low and step up to let your stomach adjust. Per the FDA label, you take one tablet once daily and increase every 30 days until you reach the **25 mg maintenance dose** on day 91:",
+      },
+      {
+        type: "table",
+        caption: "Wegovy tablet dose-escalation schedule (FDA label)",
+        headers: ["Phase", "Daily dose", "When"],
+        rows: [
+          ["Starting", "1.5 mg", "Days 1–30 (lets the body adjust)"],
+          ["Step up", "4 mg", "Days 31–60"],
+          ["Step up", "9 mg", "Days 61–90"],
+          ["Maintenance", "25 mg", "Day 91 onward"],
+        ],
+      },
+      {
+        type: "p",
+        text: "A few things the label makes clear. The maintenance dose is **25 mg**, not 9 mg — there is no 9 mg maintenance for the tablet. If you don't tolerate a step, your prescriber may delay the increase; if 25 mg itself isn't tolerated, the label suggests switching to the Wegovy 1.7 mg injection rather than staying on a lower tablet. And if you miss two or more days in a row, escalation may restart at a lower dose. The big 25 mg number isn't a stronger drug than the 2.4 mg injection — it's the same molecule dosed far higher because only a small fraction of a swallowed peptide is absorbed, which is also why the empty-stomach rule matters so much.",
+      },
+      {
+        type: "callout",
+        title: "How to take the Wegovy pill (don't skip this)",
+        text: "Take it first thing in the morning on an empty stomach, with no more than about 4 oz (120 mL) of plain water, then wait at least 30 minutes before eating, drinking anything else, or taking other medications. Swallow it whole. Get this wrong and absorption drops enough to blunt the result — it's the single biggest difference between the pill working and not.",
+      },
+      {
+        type: "h3",
+        text: "Wegovy pill vs the Wegovy injection",
+      },
+      {
+        type: "p",
+        text: "They're the same molecule, semaglutide, so the results are close: the pill produced about **16.6%** weight loss in people who stayed on treatment (OASIS-4), in the same neighborhood as the injection's roughly **15%** (STEP 1). The real choice is routine. The injection is **once weekly** with no food rules; the pill is **once daily** with the strict empty-stomach window — but it avoids needles and its lower strengths are cheaper self-pay. If a needle is the dealbreaker, the pill is a genuine, FDA-approved alternative; if a daily empty-stomach ritual sounds unworkable, the weekly injection — or the no-restrictions orforglipron pill — may suit you better. For the full semaglutide picture across forms, see our [semaglutide for weight loss guide](/semaglutide-weight-loss).",
+      },
+    ],
+  },
+
+  {
     id: "pills-vs-injections",
     heading: "Pills vs injections: the honest comparison",
     summary:
@@ -348,6 +422,21 @@ export const PILLS_SECTIONS: GuideSection[] = [
           ["Semaglutide (Wegovy)", "Injection, weekly", "~14–15%", "STEP 1 / SURMOUNT-5, ~68–72 wks"],
           ["Orforglipron (Foundayo)", "**Pill**, daily", "~11–12%", "ATTAIN-1, 72 wks"],
         ],
+      },
+      {
+        type: "chart",
+        title: "Average weight loss: the pills vs the injections",
+        caption: "Headline trial figures (different trials, different designs): SURMOUNT-5, OASIS-4 (on-treatment), STEP 1, ATTAIN-1. Pills are marked (pill).",
+        unit: "%",
+        max: 25,
+        groups: ["Mean weight loss"],
+        rows: [
+          { label: "Tirzepatide (inj.)", values: [20] },
+          { label: "Oral Wegovy (pill)", values: [16.6] },
+          { label: "Semaglutide (inj.)", values: [14.5] },
+          { label: "Orforglipron (pill)", values: [11.5] },
+        ],
+        alt: "Bar chart of average weight loss by medication: injectable tirzepatide about 20%, the oral Wegovy pill about 16.6%, injectable semaglutide about 14.5%, and the orforglipron pill about 11.5%. The oral Wegovy pill beats injectable semaglutide and trails only injectable tirzepatide.",
       },
       {
         type: "p",
@@ -901,6 +990,22 @@ export const PILLS_SECTIONS: GuideSection[] = [
 
 export const PILLS_FAQS: { q: string; a: string }[] = [
   {
+    q: "How much does the Wegovy pill cost?",
+    a: "Through Novo Nordisk's NovoCare self-pay pharmacy in 2026, the oral Wegovy tablet costs roughly $149 to $299 a month depending on strength — the lower doses are the cheapest branded route onto semaglutide. For comparison, the Wegovy injection is about $349 a month self-pay and the retail list price is around $1,349. Eligible insured patients may pay less with a savings card. Prices change, so confirm the current figure with NovoCare before buying.",
+  },
+  {
+    q: "What is the dosage of the Wegovy pill?",
+    a: "The Wegovy tablet comes in 1.5, 4, 9 and 25 mg strengths and is taken once daily. Per the FDA label you start at 1.5 mg for 30 days, then step up every 30 days — 4 mg, then 9 mg — reaching the 25 mg maintenance dose on day 91. There is no 9 mg maintenance dose; 25 mg is the target. The high number reflects that only a small fraction of a swallowed peptide is absorbed, not a stronger drug than the injection.",
+  },
+  {
+    q: "How do you take the Wegovy pill?",
+    a: "Take it first thing in the morning on an empty stomach, with no more than about 4 ounces (120 mL) of plain water — not coffee or juice — then wait at least 30 minutes before eating, drinking anything else, or taking other medications. Swallow the tablet whole without splitting, crushing or chewing it. Getting this routine right is essential: eating too soon or using other liquids blunts absorption enough to undercut the result.",
+  },
+  {
+    q: "Is the Wegovy pill as effective as the Wegovy injection?",
+    a: "They're close, because they're the same molecule — semaglutide. In its OASIS-4 trial the pill produced about 16.6% weight loss in people who stayed on treatment, in the same range as the injection's roughly 15% in STEP 1. The practical difference is the routine: the injection is once weekly with no food rules, while the pill is once daily on an empty stomach. Choose the pill to avoid needles, the injection for weekly simplicity.",
+  },
+  {
     q: "Is there a GLP-1 pill for weight loss now?",
     a: "Yes. Two GLP-1 pills are FDA-approved for weight management as of 2026: oral Wegovy (oral semaglutide 25 mg), approved in December 2025, and orforglipron (brand name Foundayo), approved in April 2026. Orforglipron is the first that can be taken without food or water restrictions.",
   },
@@ -1015,6 +1120,8 @@ export const PILLS_SOURCE_KEYS = [
   "foundayo-label",
   "foundayo-approval-news",
   "wegovy-oral-approval",
+  "wegovy-tablet-label",
+  "wegovy-pricing-2026",
   "surmount-5",
   "step-1",
   "surmount-1",

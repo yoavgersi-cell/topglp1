@@ -16,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     { url: `${base}/`, lastModified, changeFrequency: "weekly", priority: 1 },
     { url: `${base}/glp1-weight-loss-guide`, lastModified, changeFrequency: "weekly", priority: 0.95 },
-    { url: `${base}/glp1-pills`, lastModified: new Date("2026-10-24"), changeFrequency: "weekly", priority: 0.92 },
+    { url: `${base}/glp1-pills`, lastModified: new Date("2026-11-28"), changeFrequency: "weekly", priority: 0.92 },
     { url: `${base}/glp1-muscle-loss`, lastModified: new Date("2026-10-26"), changeFrequency: "weekly", priority: 0.92 },
     { url: `${base}/glp1-beyond-weight-loss`, lastModified: new Date("2026-10-31"), changeFrequency: "weekly", priority: 0.92 },
     { url: `${base}/natural-ozempic`, lastModified: new Date("2026-11-02"), changeFrequency: "weekly", priority: 0.92 },

@@ -177,6 +177,14 @@ export const SOURCES: Record<string, Source> = {
     type: "Regulatory",
     note: "Approval of the first oral GLP-1 for weight management; OASIS 4 showed 16.6% mean weight loss in adherent participants vs 2.7% on placebo over 64 weeks.",
   },
+  "wegovy-tablet-label": {
+    citation:
+      "WEGOVY (semaglutide) tablets, for oral use — Highlights of Prescribing Information. U.S. Food and Drug Administration, 2026.",
+    publisher: "U.S. Food and Drug Administration",
+    url: "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s033lbl.pdf",
+    type: "Regulatory",
+    note: "FDA label: Wegovy tablet strengths are 1.5, 4, 9 and 25 mg; start 1.5 mg once daily for 30 days, then escalate every 30 days (4 mg, 9 mg) to the 25 mg maintenance dose from day 91. Take on an empty stomach with ≤4 oz water, then wait 30 minutes.",
+  },
   "wegovy-pricing-2026": {
     citation:
       "Novo Nordisk. NovoCare Pharmacy self-pay pricing for Wegovy (injection and oral), 2026.",
