@@ -97,6 +97,73 @@ export const MED_COMPARISONS: MedComparison[] = [
     sources: ["step-1", "surmount-1", "surmount-5", "select"],
   },
   {
+    slug: "ozempic-vs-zepbound",
+    title: "Ozempic vs Zepbound",
+    description:
+      "The two biggest names in weight loss, compared — Ozempic (semaglutide) vs Zepbound (tirzepatide): what each is approved for, how much weight each produces, side effects and cost.",
+    intro:
+      "These are the two most-searched brand names in the GLP-1 world — but they're different drugs, approved for different things. Ozempic is semaglutide, FDA-approved for type 2 diabetes; Zepbound is tirzepatide, FDA-approved for weight loss. People lose weight on both, but only one is actually approved and dosed for it, and in a head-to-head trial the two molecules did not perform equally. Here's the honest comparison.",
+    aName: "Ozempic",
+    bName: "Zepbound",
+    aMedSlug: "semaglutide",
+    bMedSlug: "tirzepatide",
+    winner: "b",
+    winnerReason:
+      "For weight loss, Zepbound is the clearer choice — it's FDA-approved and dosed for weight management, and in the head-to-head SURMOUNT-5 trial tirzepatide produced more weight loss than semaglutide (~20% vs ~14%). Ozempic is a type-2-diabetes drug that also reduces weight; if you have diabetes, it may be the covered, appropriate option.",
+    chooseA: "you have type 2 diabetes — Ozempic is approved for it, often covered, and reduces weight as well as blood sugar.",
+    chooseB: "your goal is weight loss — Zepbound is the on-label, higher-efficacy option, with a self-pay vial route.",
+    specRows: [
+      { label: "Active molecule", a: "Semaglutide (GLP-1)", b: "Tirzepatide (GIP + GLP-1)" },
+      { label: "Maker", a: "Novo Nordisk", b: "Eli Lilly" },
+      { label: "FDA-approved for", a: "Type 2 diabetes (+ CV-risk reduction)", b: "Chronic weight management; obstructive sleep apnea" },
+      { label: "Route & max dose", a: "Weekly injection, up to 2.0 mg", b: "Weekly injection, up to 15 mg" },
+      { label: "Weight loss", a: "Significant, but dosed for glucose", b: "~15–20.9% by dose (SURMOUNT-1)" },
+      { label: "Head-to-head (SURMOUNT-5)", a: "~14% (semaglutide)", b: "~20% (tirzepatide, superior)" },
+      { label: "Self-pay", a: "Varies; see NovoCare", b: "~$299–$499/mo (LillyDirect vials)" },
+      { label: "Insurance coverage", a: "Often covered (diabetes)", b: "Often excluded (weight loss)" },
+    ],
+    efficacy: [
+      "The honest starting point: Ozempic and Zepbound are not the same drug and were not approved for the same thing. Ozempic is semaglutide, approved for type 2 diabetes and dosed up to 2.0 mg weekly for blood-sugar control — people lose meaningful weight on it, which is why it became famous, but weight loss is not its on-label use. Zepbound is tirzepatide, a dual GIP/GLP-1 agonist approved specifically for chronic weight management (and obstructive sleep apnea), dosed up to 15 mg.",
+      "When the two molecules were compared head-to-head at weight-loss doses in SURMOUNT-5, tirzepatide produced greater average weight loss than semaglutide — roughly 20% versus about 14% over 72 weeks. In its own pivotal obesity trial (SURMOUNT-1), tirzepatide reached about 15%, 19.5% and up to ~20.9% at its 5, 10 and 15 mg doses. So for weight loss specifically, the tirzepatide in Zepbound is the stronger tool. The fair caveat: that trial pitted tirzepatide against the higher 2.4 mg weight-loss dose of semaglutide (Wegovy), not the 2.0 mg diabetes dose in Ozempic — Ozempic is the lower-dosed, diabetes-indicated version of the same molecule.",
+    ],
+    chart: {
+      type: "chart",
+      title: "Weight loss head-to-head: semaglutide vs tirzepatide (SURMOUNT-5)",
+      caption: "Source: SURMOUNT-5 (Aronne et al., NEJM 2025), 72 weeks. Compares the molecules at weight-loss doses; Ozempic is the diabetes-dosed (≤2.0 mg) version of semaglutide.",
+      unit: "%",
+      max: 25,
+      groups: ["Mean weight loss"],
+      rows: [
+        { label: "Zepbound (tirzepatide)", values: [20] },
+        { label: "Semaglutide (Wegovy dose)", values: [14] },
+      ],
+      alt: "Bar chart of the SURMOUNT-5 head-to-head trial over 72 weeks: tirzepatide (the molecule in Zepbound) produced about 20% mean weight loss versus about 14% for semaglutide, the molecule in Ozempic and Wegovy. Ozempic itself is dosed lower for diabetes.",
+    },
+    safety:
+      "Both carry very similar, mostly gastrointestinal side effects — nausea, diarrhea, constipation and vomiting, worst during dose escalation and usually easing with time — plus the same class warnings (pancreatitis, gallbladder problems, and a boxed warning for thyroid C-cell tumors). Neither is appropriate for anyone with a personal or family history of medullary thyroid carcinoma or MEN 2. Semaglutide (Ozempic/Wegovy) additionally has proven cardiovascular-outcome data (SELECT), while tirzepatide's cardiovascular-outcome evidence is still maturing.",
+    cost:
+      "Both are branded and expensive at list (~$1,000+/month). For cash pay, Lilly lists Zepbound single-dose vials from about $299/month (low dose) up to roughly $449–$499 at higher doses via LillyDirect; Novo Nordisk sells semaglutide self-pay through NovoCare. Coverage is more common for Ozempic because it's a diabetes drug; Zepbound, as a weight-loss drug, is more often excluded. Confirm current pricing with the makers directly, and see our cheapest-GLP-1 options if cost is the deciding factor.",
+    faqs: [
+      {
+        q: "Are Ozempic and Zepbound the same thing?",
+        a: "No. Ozempic is semaglutide (a GLP-1 drug from Novo Nordisk, approved for type 2 diabetes), and Zepbound is tirzepatide (a dual GIP/GLP-1 drug from Eli Lilly, approved for weight management). They're different molecules from different makers, approved for different uses — unlike Ozempic and Wegovy, which are the same drug.",
+      },
+      {
+        q: "Which is better for weight loss, Ozempic or Zepbound?",
+        a: "For weight loss, Zepbound — it's FDA-approved and dosed for weight management, and in the head-to-head SURMOUNT-5 trial tirzepatide beat semaglutide (about 20% vs 14%). Ozempic is a diabetes drug that also reduces weight but isn't approved or dosed for weight loss; the on-label semaglutide product for that is Wegovy.",
+      },
+      {
+        q: "Can I get Ozempic for weight loss instead of Zepbound?",
+        a: "Ozempic is sometimes prescribed off-label for weight loss, but it's approved and dosed for type 2 diabetes. If weight loss is your goal, the on-label options are Zepbound (tirzepatide) or Wegovy (the weight-loss-dosed version of semaglutide). A clinician decides what's appropriate for you, factoring in whether you also have diabetes.",
+      },
+      {
+        q: "Does Ozempic or Zepbound have better heart data?",
+        a: "Semaglutide (Ozempic/Wegovy) has the stronger cardiovascular-outcome evidence: the SELECT trial showed a roughly 20% reduction in major cardiovascular events. Tirzepatide (Zepbound) is highly effective for weight and metabolic markers, but its dedicated cardiovascular-outcome data is still maturing. If proven heart-risk reduction is a priority, that favors semaglutide.",
+      },
+    ],
+    sources: ["surmount-5", "surmount-1", "step-1", "select", "lilly-direct-pricing"],
+  },
+  {
     slug: "ozempic-vs-wegovy",
     title: "Ozempic vs Wegovy",
     description:
