@@ -97,6 +97,73 @@ export const MED_COMPARISONS: MedComparison[] = [
     sources: ["step-1", "surmount-1", "surmount-5", "select"],
   },
   {
+    slug: "wegovy-vs-mounjaro",
+    title: "Wegovy vs Mounjaro",
+    description:
+      "Wegovy (semaglutide) vs Mounjaro (tirzepatide) — two different drugs approved for two different things. What each treats, how much weight each produces, side effects and cost, with the trial data.",
+    intro:
+      "Wegovy and Mounjaro get compared constantly, but they aren't two versions of one drug — they're different molecules, from different makers, approved for different jobs. Wegovy is semaglutide, approved for weight loss. Mounjaro is tirzepatide, approved for type 2 diabetes. People lose weight on both, yet only one is actually approved for it, and the molecule that is dosed for diabetes happens to be the more powerful one for weight. Here's how to make sense of that.",
+    aName: "Wegovy",
+    bName: "Mounjaro",
+    aMedSlug: "semaglutide",
+    bMedSlug: "tirzepatide",
+    winner: "depends",
+    winnerReason:
+      "It depends on what you're treating. For weight loss, Wegovy is the on-label choice — Mounjaro is approved for diabetes, not weight. But Mounjaro's molecule, tirzepatide, is the stronger one for weight (about 20% vs 14% head-to-head), and its on-label weight-loss twin is Zepbound. For type 2 diabetes, Mounjaro is the approved, usually covered option.",
+    chooseA: "your goal is weight loss and you don't have diabetes — Wegovy is FDA-approved and dosed for it.",
+    chooseB: "you have type 2 diabetes — Mounjaro is approved for it, often covered, and produces strong weight loss too.",
+    specRows: [
+      { label: "Active molecule", a: "Semaglutide (GLP-1)", b: "Tirzepatide (GIP + GLP-1)" },
+      { label: "Maker", a: "Novo Nordisk", b: "Eli Lilly" },
+      { label: "FDA-approved for", a: "Chronic weight management (+ CV-risk reduction)", b: "Type 2 diabetes (+ CV-risk reduction)" },
+      { label: "On-label for weight loss?", a: "Yes", b: "No (diabetes drug)" },
+      { label: "Route & max dose", a: "Weekly injection, up to 2.4 mg", b: "Weekly injection, up to 15 mg" },
+      { label: "Weight loss", a: "~15% (STEP 1)", b: "Significant, but dosed for glucose" },
+      { label: "Molecule head-to-head (SURMOUNT-5)", a: "~14% (semaglutide)", b: "~20% (tirzepatide, superior)" },
+      { label: "Insurance coverage", a: "Often excluded (weight loss)", b: "Often covered (diabetes)" },
+    ],
+    efficacy: [
+      "Start with what each is for, because that's the real difference. Wegovy is semaglutide at the 2.4 mg weight-loss dose, FDA-approved specifically for chronic weight management — in its STEP 1 trial it produced about 15% average weight loss over 68 weeks. Mounjaro is tirzepatide, approved for type 2 diabetes and dosed up to 15 mg for blood-sugar control; people lose substantial weight on it, but weight loss is not its on-label use.",
+      "Here's the twist. When the two molecules were compared head-to-head at weight-loss doses in SURMOUNT-5, tirzepatide beat semaglutide — about 20% versus 14% over 72 weeks — and in its own obesity trial (SURMOUNT-1) tirzepatide reached up to ~20.9%. So the molecule inside Mounjaro is the more powerful one for weight. But if weight loss is your goal, the on-label way to get that molecule isn't Mounjaro — it's Zepbound, tirzepatide approved for weight management. Wegovy, meanwhile, is the on-label semaglutide for weight loss and carries proven cardiovascular-outcome data (SELECT).",
+    ],
+    chart: {
+      type: "chart",
+      title: "Weight loss: Wegovy's semaglutide vs tirzepatide (Mounjaro's molecule)",
+      caption: "Sources: STEP 1 (Wilding et al., NEJM 2021) for semaglutide; SURMOUNT-5 (Aronne et al., NEJM 2025) head-to-head for tirzepatide. Mounjaro is dosed for diabetes; its on-label weight-loss twin is Zepbound.",
+      unit: "%",
+      max: 25,
+      groups: ["Mean weight loss"],
+      rows: [
+        { label: "Tirzepatide (Mounjaro's molecule)", values: [20] },
+        { label: "Wegovy (semaglutide)", values: [15] },
+      ],
+      alt: "Bar chart comparing weight loss: tirzepatide, the molecule in Mounjaro and Zepbound, produced about 20% in the SURMOUNT-5 head-to-head, versus about 15% for Wegovy (semaglutide) in STEP 1. Mounjaro is dosed for diabetes, not weight loss.",
+    },
+    safety:
+      "The two share very similar, mostly gastrointestinal side effects — nausea, diarrhea, constipation and vomiting, worst during dose escalation and usually easing with time — plus the same class warnings (pancreatitis, gallbladder problems, and a boxed warning for thyroid C-cell tumors). Neither suits anyone with a personal or family history of medullary thyroid carcinoma or MEN 2. Semaglutide (Wegovy) has the stronger cardiovascular-outcome evidence from SELECT; tirzepatide's dedicated weight-loss cardiovascular-outcome data is still maturing, though Mounjaro gained a diabetes CV-risk indication in 2026.",
+    cost:
+      "Both are branded and expensive at list (~$1,000+/month). Novo Nordisk sells Wegovy self-pay through NovoCare (about $349/month for the injection), while Lilly sells Mounjaro self-pay (reported around $499/month) through LillyDirect. Coverage is more common for Mounjaro because it's a diabetes drug; Wegovy, as a weight-loss drug, is more often excluded. Confirm current pricing with the makers directly, and see our cheapest-GLP-1 options if cost is the deciding factor.",
+    faqs: [
+      {
+        q: "Are Wegovy and Mounjaro the same drug?",
+        a: "No. Wegovy is semaglutide (a GLP-1 drug from Novo Nordisk, approved for weight loss), and Mounjaro is tirzepatide (a dual GIP/GLP-1 drug from Eli Lilly, approved for type 2 diabetes). They're different molecules from different makers, approved for different conditions.",
+      },
+      {
+        q: "Which causes more weight loss, Wegovy or Mounjaro?",
+        a: "Mounjaro's molecule, tirzepatide, is more powerful for weight — in the head-to-head SURMOUNT-5 trial it produced about 20% versus about 14% for semaglutide. But Mounjaro is approved for diabetes, not weight loss. If you want that stronger molecule on-label for weight loss, the product is Zepbound (also tirzepatide); Wegovy is the on-label semaglutide option.",
+      },
+      {
+        q: "Can I get Mounjaro for weight loss?",
+        a: "Mounjaro is approved for type 2 diabetes and is sometimes prescribed off-label for weight loss, but the on-label tirzepatide product for weight management is Zepbound. If you have diabetes, Mounjaro may be the appropriate, covered choice; if your goal is purely weight loss, Wegovy or Zepbound are the approved options. A clinician decides what fits your situation.",
+      },
+      {
+        q: "Is Wegovy or Mounjaro easier to get covered by insurance?",
+        a: "Usually Mounjaro, because it's a type 2 diabetes drug and plans cover diabetes treatment more readily. Wegovy is a weight-loss drug, and many commercial plans restrict or exclude GLP-1s for obesity. Coverage varies by plan and often requires prior authorization, so check your specific formulary.",
+      },
+    ],
+    sources: ["step-1", "surmount-5", "surmount-1", "select", "mounjaro-2026"],
+  },
+  {
     slug: "ozempic-vs-zepbound",
     title: "Ozempic vs Zepbound",
     description:

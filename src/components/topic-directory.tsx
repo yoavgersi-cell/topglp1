@@ -27,6 +27,7 @@ export const TOPIC_CLUSTERS: { title: string; links: { href: string; label: stri
       { href: "/vs/mounjaro-vs-ozempic", label: "Mounjaro vs Ozempic" },
       { href: "/vs/mounjaro-vs-zepbound", label: "Mounjaro vs Zepbound" },
       { href: "/vs/ozempic-vs-zepbound", label: "Ozempic vs Zepbound" },
+      { href: "/vs/wegovy-vs-mounjaro", label: "Wegovy vs Mounjaro" },
       { href: "/vs", label: "All drug comparisons" },
     ],
   },
