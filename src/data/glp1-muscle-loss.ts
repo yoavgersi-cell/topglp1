@@ -18,7 +18,7 @@ import type { Block, GuideSection } from "./glp1-weight-loss-guide";
 
 export type { Block, GuideSection };
 
-export const MUSCLE_REVIEWED = "2026-10-26";
+export const MUSCLE_REVIEWED = "2026-12-07";
 
 export const MUSCLE_META = {
   path: "/glp1-muscle-loss",
@@ -137,6 +137,19 @@ export const MUSCLE_SECTIONS: GuideSection[] = [
           { value: "+~3 pts", label: "Increase in lean mass as a share of total body weight — body composition improved" },
           { value: "¼–⅓", label: "Share of total weight lost that is lean mass, across 2026 analyses — similar to dieting" },
         ],
+      },
+      {
+        type: "chart",
+        title: "Where the weight comes from: fat vs lean mass (STEP 1 DXA)",
+        caption: "Source: STEP 1 body-composition substudy (Postgrad Med 2022), semaglutide 2.4 mg over 68 weeks. Bars show the percentage fall in each tissue — far more fat came off than lean, so lean mass rose as a share of body weight.",
+        unit: "%",
+        max: 25,
+        groups: ["Reduction over 68 weeks"],
+        rows: [
+          { label: "Fat mass", values: [19.3] },
+          { label: "Lean mass", values: [9.7] },
+        ],
+        alt: "Bar chart of the STEP 1 DXA substudy: semaglutide reduced total fat mass by about 19.3% and lean body mass by about 9.7% over 68 weeks. About twice as much fat as lean was lost, so body composition improved.",
       },
       {
         type: "h3",
