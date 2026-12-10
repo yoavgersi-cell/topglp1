@@ -129,6 +129,14 @@ export const SOURCES: Record<string, Source> = {
     type: "Clinical trial",
     note: "SELECT — 20% reduction in major cardiovascular events in adults with obesity and existing heart disease.",
   },
+  flow: {
+    citation:
+      "Perkovic V, et al. Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes (FLOW). N Engl J Med. 2024;391(2):109–121.",
+    publisher: "New England Journal of Medicine",
+    url: "https://www.nejm.org/doi/full/10.1056/NEJMoa2403347",
+    type: "Clinical trial",
+    note: "FLOW — semaglutide reduced the primary composite kidney outcome (major kidney events and cardiovascular death) by 24% (HR 0.76) in adults with type 2 diabetes and chronic kidney disease; trial stopped early for benefit.",
+  },
   "retatrutide-p2": {
     citation:
       "Jastreboff AM, et al. Triple–Hormone-Receptor Agonist Retatrutide for Obesity — A Phase 2 Trial. N Engl J Med. 2023;389(6):514–526.",

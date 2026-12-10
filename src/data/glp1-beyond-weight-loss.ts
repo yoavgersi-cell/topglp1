@@ -17,7 +17,7 @@ import type { Block, GuideSection } from "./glp1-weight-loss-guide";
 
 export type { Block, GuideSection };
 
-export const BEYOND_REVIEWED = "2026-10-31";
+export const BEYOND_REVIEWED = "2026-12-10";
 
 export const BEYOND_META = {
   path: "/glp1-beyond-weight-loss",
@@ -167,6 +167,19 @@ export const BEYOND_SECTIONS: GuideSection[] = [
           ["Chronic kidney disease (with type 2 diabetes)", "Semaglutide (Ozempic)", "FLOW", "Yes (Jan 2025)"],
           ["MASH (fatty liver disease)", "Semaglutide (Wegovy)", "ESSENCE", "Yes — accelerated (Aug 2025)"],
         ],
+      },
+      {
+        type: "chart",
+        title: "Proven risk reductions in the landmark outcome trials",
+        caption: "Relative risk reduction vs placebo in each trial's primary adverse-outcome composite. Sources: SELECT (Lincoff et al., NEJM 2023) for cardiovascular events; FLOW (Perkovic et al., NEJM 2024) for kidney events plus cardiovascular death in type 2 diabetes with CKD.",
+        unit: "%",
+        max: 30,
+        groups: ["Risk reduction vs placebo"],
+        rows: [
+          { label: "Kidney events (FLOW)", values: [24] },
+          { label: "Cardiac events (SELECT)", values: [20] },
+        ],
+        alt: "Bar chart of relative risk reduction versus placebo in the landmark GLP-1 outcome trials: FLOW cut the primary kidney composite by about 24%, and SELECT cut major cardiovascular events by about 20%. Both are reductions in each trial's primary adverse-outcome composite.",
       },
       {
         type: "p",
@@ -324,7 +337,7 @@ export const BEYOND_SECTIONS: GuideSection[] = [
       },
       {
         type: "p",
-        text: "The FLOW trial tested semaglutide in adults who had both type 2 diabetes and chronic kidney disease. The drug significantly **reduced the risk of major kidney events — worsening kidney function, kidney failure, and death from kidney or cardiovascular causes**. The trial was actually stopped early because the benefit was clear enough that continuing the placebo group was hard to justify. On the strength of it, the FDA approved **Ozempic in January 2025 to reduce the risk of worsening kidney disease and cardiovascular death in adults with type 2 diabetes and chronic kidney disease** — the first GLP-1 to earn a kidney-protection indication.",
+        text: "The FLOW trial tested semaglutide in adults who had both type 2 diabetes and chronic kidney disease. The drug **reduced the risk of major kidney events — worsening kidney function, kidney failure, and death from kidney or cardiovascular causes — by about 24%** (hazard ratio 0.76). The trial was actually stopped early because the benefit was clear enough that continuing the placebo group was hard to justify. On the strength of it, the FDA approved **Ozempic in January 2025 to reduce the risk of worsening kidney disease and cardiovascular death in adults with type 2 diabetes and chronic kidney disease** — the first GLP-1 to earn a kidney-protection indication.",
       },
       {
         type: "callout",
@@ -952,6 +965,7 @@ export const BEYOND_HOWTO = {
 
 export const BEYOND_SOURCE_KEYS = [
   "select",
+  "flow",
   "surmount-osa",
   "wegovy-mash",
   "evoke-alzheimers",

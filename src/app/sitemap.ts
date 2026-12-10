@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/glp1-weight-loss-guide`, lastModified, changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/glp1-pills`, lastModified: new Date("2026-11-28"), changeFrequency: "weekly", priority: 0.92 },
     { url: `${base}/glp1-muscle-loss`, lastModified: new Date("2026-12-07"), changeFrequency: "weekly", priority: 0.92 },
-    { url: `${base}/glp1-beyond-weight-loss`, lastModified: new Date("2026-10-31"), changeFrequency: "weekly", priority: 0.92 },
+    { url: `${base}/glp1-beyond-weight-loss`, lastModified: new Date("2026-12-10"), changeFrequency: "weekly", priority: 0.92 },
     { url: `${base}/natural-ozempic`, lastModified: new Date("2026-11-02"), changeFrequency: "weekly", priority: 0.92 },
     { url: `${base}/stopping-glp1`, lastModified: new Date("2026-11-05"), changeFrequency: "weekly", priority: 0.92 },
     { url: `${base}/tirzepatide-weight-loss`, lastModified: new Date("2026-11-09"), changeFrequency: "weekly", priority: 0.95 },
