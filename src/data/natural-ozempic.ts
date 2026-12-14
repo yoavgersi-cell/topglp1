@@ -16,7 +16,7 @@ import type { Block, GuideSection } from "./glp1-weight-loss-guide";
 
 export type { Block, GuideSection };
 
-export const NATURAL_REVIEWED = "2026-11-02";
+export const NATURAL_REVIEWED = "2026-12-14";
 
 export const NATURAL_META = {
   path: "/natural-ozempic",
@@ -131,6 +131,20 @@ export const NATURAL_SECTIONS: GuideSection[] = [
           { value: "~2 lb", label: "Average weight loss from berberine, the most-hyped 'natural' option, across 23 trials" },
           { value: "Minutes", label: "How quickly your body breaks down its own natural GLP-1 — vs days for the drugs" },
         ],
+      },
+      {
+        type: "chart",
+        title: "The gap, in pounds: 'natural Ozempic' vs the real thing",
+        caption: "Illustrative pounds lost by a 220 lb (100 kg) adult. Drug bars apply the trial average percentages (SURMOUNT-1 tirzepatide ~20%, STEP 1 semaglutide ~14.9%) to that weight; berberine is the ~0.9 kg average from the 2026 meta-analysis of 23 trials. Same reference weight, so the bars are directly comparable.",
+        unit: " lb",
+        max: 46,
+        groups: ["Approx. pounds lost (220 lb adult)"],
+        rows: [
+          { label: "Tirzepatide", values: [44] },
+          { label: "Semaglutide", values: [33] },
+          { label: "Berberine", values: [2] },
+        ],
+        alt: "Bar chart of approximate pounds lost by a 220-pound adult: tirzepatide about 44 lb (~20%), semaglutide about 33 lb (~14.9%), and berberine about 2 lb (~0.9 kg from the 2026 meta-analysis). The drugs dwarf the most-hyped 'natural Ozempic' supplement.",
       },
       {
         type: "callout",
