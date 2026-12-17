@@ -111,7 +111,7 @@ export const SOURCES: Record<string, Source> = {
     publisher: "Eli Lilly (LillyDirect)",
     url: "https://www.lilly.com/lillydirect/zepbound",
     type: "Policy analysis",
-    note: "LillyDirect self-pay Zepbound vials from ~$299–$449/month by dose (45-day refill terms); retail list price runs ~$1,000+/month. Confirm current pricing directly.",
+    note: "LillyDirect self-pay Zepbound vials ~$299 (2.5 mg) to ~$449/month (7.5–15 mg maintenance) by dose, with on-time 45-day refills required to keep the rate; retail list price ~$1,086/month ($1,086.37 per 28-day fill). Confirm current pricing directly.",
   },
   "hims-novo-2026": {
     citation:
