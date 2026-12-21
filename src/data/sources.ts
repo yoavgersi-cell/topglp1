@@ -177,6 +177,14 @@ export const SOURCES: Record<string, Source> = {
     type: "Policy analysis",
     note: "Reporting on the April 2026 FDA approval of orforglipron (Foundayo), the first oral GLP-1 with no food or water restrictions, under the FDA National Priority Voucher program.",
   },
+  "foundayo-lilly": {
+    citation:
+      "Eli Lilly. FDA approves Lilly's Foundayo (orforglipron), the only GLP-1 pill for weight loss with no food or water restrictions (April 1, 2026); LillyDirect self-pay pricing.",
+    publisher: "Eli Lilly and Company",
+    url: "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayotm-orforglipron-only-glp-1-pill",
+    type: "Regulatory",
+    note: "Foundayo (orforglipron) was FDA-approved April 1, 2026 for chronic weight management, and later for glycemic control in type 2 diabetes. Sold through LillyDirect at about $149/month self-pay, or roughly $25/month with eligible commercial coverage. First oral small-molecule (non-peptide) GLP-1.",
+  },
   "wegovy-oral-approval": {
     citation:
       "Novo Nordisk. FDA approves once-daily oral Wegovy (semaglutide 25 mg) for chronic weight management (December 2025); pivotal OASIS 4 trial.",

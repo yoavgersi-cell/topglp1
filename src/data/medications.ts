@@ -11,6 +11,8 @@
 // educational content, not medical advice — see the disclaimer page.
 // ─────────────────────────────────────────────────────────────────────────────
 
+import type { Block } from "./glp1-weight-loss-guide";
+
 export type MedStatus = "fda-approved" | "investigational" | "compounded";
 
 export interface DoseStep {
@@ -83,6 +85,8 @@ export interface Medication {
   sources: string[];
   /** Accent hex used on the medication page hero. */
   accent: string;
+  /** Optional verified comparison chart, rendered under the efficacy section. */
+  chart?: Extract<Block, { type: "chart" }>;
 }
 
 export const MEDICATIONS: Medication[] = [
@@ -285,6 +289,136 @@ export const MEDICATIONS: Medication[] = [
     relatedProviders: ["embody", "altrx", "wellmedr", "trimrx", "healthrx"],
     sources: ["surmount-1", "surmount-5", "niddk-obesity-meds", "fda-unapproved-glp1"],
     accent: "#2563EB",
+  },
+  {
+    slug: "orforglipron",
+    name: "Orforglipron",
+    seoTitle: "Orforglipron (Foundayo): The GLP-1 Pill, Dosing & Results",
+    seoDescription:
+      "Orforglipron (Foundayo) is the first oral GLP-1 pill with no food or water restrictions, FDA-approved in 2026. Dosing (0.8–17.2 mg), ~11% average weight loss, side effects and $149/mo cost, explained.",
+    drugClass: "Oral small-molecule GLP-1 receptor agonist",
+    route: "Oral tablet",
+    status: "fda-approved",
+    statusLabel: "FDA-approved",
+    brandNames: ["Foundayo"],
+    oneLiner:
+      "The first GLP-1 that's a small molecule rather than a peptide — Eli Lilly's Foundayo pill is taken once daily, any time, with no food or water rules.",
+    summary: [
+      "Orforglipron, sold as Foundayo, is the first GLP-1 receptor agonist that is a small molecule rather than a peptide. That chemistry matters: unlike every GLP-1 before it, it survives the gut well enough to work as an ordinary once-daily pill you can take any time of day, with or without food or water.",
+      "The FDA approved Foundayo for chronic weight management on April 1, 2026, and later for blood-sugar control in type 2 diabetes. In its pivotal ATTAIN-1 trial, adults lost about 11% of their body weight (roughly 27 lb) over 72 weeks at the top dose — less than the strongest injectables, but without needles or fasting.",
+      "Foundayo is a patented brand-name drug sold through Lilly's own pharmacy, LillyDirect, at about $149/month self-pay or roughly $25/month with eligible commercial insurance. There is no compounded version, and it should not be combined with another GLP-1.",
+    ],
+    keyTakeaways: [
+      "First small-molecule (non-peptide) GLP-1 — a true once-daily pill with no food, water or timing restrictions.",
+      "FDA-approved April 2026 for weight management; later for type 2 diabetes.",
+      "~11% average weight loss (about 27 lb) at the 17.2 mg dose over 72 weeks in ATTAIN-1.",
+      "Brand-name only through LillyDirect (~$149/mo self-pay); no compounded version exists.",
+    ],
+    howItWorks: [
+      "Like other GLP-1 drugs, orforglipron mimics the gut hormone GLP-1: it slows stomach emptying so you feel full longer, dials down appetite and food cravings in the brain, and prompts the pancreas to release insulin when blood sugar is high.",
+      "What's different is its structure. Semaglutide and tirzepatide are peptides — fragile protein-like chains the stomach would digest, which is why they're injected (or, for oral Wegovy, taken on an empty stomach with special absorption chemistry). Orforglipron is a small molecule, stable enough to swallow like an ordinary tablet with no food, water or timing rules.",
+      "That convenience is the whole point: a daily pill with none of the injection or fasting friction. The trade-off is potency — in trials the pill produced less average weight loss than the injectable dual agonist tirzepatide.",
+    ],
+    efficacy: {
+      headline: "~11% average body-weight loss at 72 weeks (ATTAIN-1, top dose).",
+      detail:
+        "In the pivotal ATTAIN-1 trial, adults with obesity or overweight without diabetes lost about 11% of their body weight (roughly 27 lb) at the 17.2 mg dose over 72 weeks, versus about 2% on placebo. That is a meaningful result, but below the strongest injectables — the trade-off for a needle-free, no-restriction pill. In people with type 2 diabetes (ATTAIN-2), it produced about 10.5% weight loss and a roughly 1.8-point A1C reduction at the top dose.",
+      trials: [
+        { name: "ATTAIN-1 (obesity, 72 wk)", result: "~11% mean weight loss at 17.2 mg vs ~2% placebo" },
+        { name: "ATTAIN-2 (type 2 diabetes)", result: "~10.5% mean weight loss and ~1.8-point A1C reduction at the top dose" },
+        { name: "vs the injectables", result: "Below semaglutide (~15%, STEP 1) and tirzepatide (~20%, SURMOUNT-1) — convenience vs peak efficacy" },
+      ],
+    },
+    chart: {
+      type: "chart",
+      title: "How orforglipron's weight loss compares",
+      caption:
+        "Mean body-weight reduction at the top dose in each drug's pivotal obesity trial (adults without diabetes): oral orforglipron 17.2 mg over 72 weeks (ATTAIN-1), injectable semaglutide 2.4 mg over 68 weeks (STEP 1), injectable tirzepatide over 72 weeks (SURMOUNT-1). These are separate trials, not a head-to-head, so compare the magnitudes rather than decimals. Orforglipron is the only pill of the three.",
+      unit: "%",
+      max: 22,
+      groups: ["Mean weight loss at top dose"],
+      rows: [
+        { label: "Orforglipron (pill)", values: [11] },
+        { label: "Semaglutide (shot)", values: [14.9] },
+        { label: "Tirzepatide (shot)", values: [20.9] },
+      ],
+      alt:
+        "Bar chart comparing mean weight loss at the top dose in each drug's pivotal obesity trial: oral orforglipron about 11% over 72 weeks (ATTAIN-1), injectable semaglutide about 14.9% over 68 weeks (STEP 1), and injectable tirzepatide about 20.9% over 72 weeks (SURMOUNT-1). Orforglipron, the only pill, delivers less weight loss than the injections but without needles or food and water restrictions.",
+    },
+    dosing: {
+      intro:
+        "Foundayo uses a slow, label-defined escalation: you start low and step up no sooner than every 30 days, which gives your gut time to adapt and limits nausea. Steps past 5.5 mg are optional and based on your response and tolerability.",
+      schedule: [
+        { phase: "Weeks 1–4", dose: "0.8 mg once daily", note: "Starting dose. Take any time of day, with or without food; swallow whole." },
+        { phase: "Weeks 5–8", dose: "2.5 mg once daily", note: "Only after at least 30 days at 0.8 mg." },
+        { phase: "Weeks 9–12", dose: "5.5 mg once daily", note: "Only after at least 30 days at 2.5 mg." },
+        { phase: "Maintenance", dose: "9, 14.5 or 17.2 mg once daily", note: "Optional further steps, each after ≥30 days, based on response and tolerability. Maximum dose is 17.2 mg." },
+      ],
+      notes: [
+        "Take once daily with or without food — unlike oral Wegovy, there are no fasting or water restrictions and no fixed time of day.",
+        "Swallow tablets whole and take no more than one a day. If you miss 7 or more days in a row, your clinician restarts you at a lower dose.",
+        "Not recommended alongside another GLP-1 medication. With a strong CYP3A4 inhibitor, the maximum dose is 9 mg.",
+      ],
+    },
+    sideEffects: {
+      common: [
+        "Nausea",
+        "Diarrhea",
+        "Vomiting",
+        "Constipation",
+        "Indigestion and decreased appetite",
+      ],
+      serious: [
+        "Boxed warning: risk of thyroid C-cell tumors (seen in rodents) — contraindicated with a personal or family history of medullary thyroid cancer (MTC) or MEN 2",
+        "Pancreatitis, gallbladder problems and (combined with insulin or sulfonylureas) low blood sugar, as with the GLP-1 class",
+      ],
+      management:
+        "Side effects are mostly gastrointestinal and tend to ease as the dose steps up slowly — the 30-day-per-step schedule exists precisely to limit nausea. Foundayo carries the same boxed warning as other GLP-1s for a risk of thyroid C-cell tumors and is contraindicated if you or a close relative has had medullary thyroid cancer (MTC) or MEN 2.",
+    },
+    cost: {
+      brandedRange: "~$149/month self-pay (LillyDirect); ~$25/month with eligible commercial insurance",
+      insuranceNote:
+        "Foundayo is a brand-name pill sold through Lilly's direct pharmacy (LillyDirect). Self-pay is about $149/month; with eligible commercial coverage a savings program can bring it to roughly $25/month. There is no compounded version — orforglipron is a patented small molecule.",
+    },
+    whoFor: [
+      "People who want an effective GLP-1 but strongly prefer a pill to a weekly injection",
+      "Anyone who found oral Wegovy's empty-stomach, water-limited routine impractical — Foundayo has no food or water rules",
+      "People for whom about 11% weight loss is a meaningful, realistic target",
+    ],
+    whoNotFor: [
+      "People chasing the maximum possible weight loss — injectable tirzepatide averages roughly double",
+      "Anyone with a personal or family history of medullary thyroid cancer or MEN 2 (a contraindication)",
+      "People already taking another GLP-1 (combining them is not recommended)",
+    ],
+    faqs: [
+      {
+        q: "Is orforglipron (Foundayo) FDA-approved?",
+        a: "Yes. The FDA approved Foundayo (orforglipron) for chronic weight management on April 1, 2026, in adults with obesity or overweight plus a weight-related condition, and later approved it to improve blood-sugar control in type 2 diabetes. It is sold as a brand-name pill through LillyDirect.",
+      },
+      {
+        q: "How much weight can you lose on orforglipron?",
+        a: "In the pivotal ATTAIN-1 trial, adults lost about 11% of their body weight (roughly 27 lb) at the 17.2 mg top dose over 72 weeks, versus about 2% on placebo. That is below injectable semaglutide (~15%) and tirzepatide (~20%), but it is achieved with a daily pill instead of a weekly shot.",
+      },
+      {
+        q: "Is orforglipron a pill or an injection?",
+        a: "A once-daily oral tablet. Orforglipron is the first GLP-1 that is a small molecule rather than a peptide, so — unlike oral Wegovy — it can be taken any time of day with or without food or water, with no fasting routine.",
+      },
+      {
+        q: "How much does Foundayo cost?",
+        a: "About $149/month self-pay through LillyDirect, or roughly $25/month with eligible commercial insurance. There is no compounded version, because orforglipron is a patented small molecule rather than an off-patent one like semaglutide.",
+      },
+      {
+        q: "Orforglipron vs semaglutide — which is better?",
+        a: "Injectable semaglutide averages more weight loss (about 15% vs orforglipron's 11%), but orforglipron is a no-restriction daily pill rather than a weekly shot. The better choice comes down to whether you prioritize convenience or peak efficacy — see our GLP-1 pills guide for the full pill-vs-injection comparison.",
+      },
+      {
+        q: "What are the side effects of orforglipron?",
+        a: "Mostly gastrointestinal — nausea, diarrhea, vomiting and constipation — which tend to ease as the dose steps up slowly over months. Like all GLP-1s it carries a boxed warning for a risk of thyroid C-cell tumors and is contraindicated if you or a close relative has had medullary thyroid cancer (MTC) or MEN 2.",
+      },
+    ],
+    relatedProviders: [],
+    sources: ["attain-1", "attain-2", "foundayo-label", "foundayo-lilly", "foundayo-approval-news", "step-1", "surmount-1"],
+    accent: "#0E7490",
   },
   {
     slug: "retatrutide",

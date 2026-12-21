@@ -13,6 +13,7 @@ export const TOPIC_CLUSTERS: { title: string; links: { href: string; label: stri
       { href: "/semaglutide-weight-loss", label: "Semaglutide for weight loss: the complete guide" },
       { href: "/medications/semaglutide", label: "Semaglutide (Wegovy, Ozempic)" },
       { href: "/medications/tirzepatide", label: "Tirzepatide (Zepbound, Mounjaro)" },
+      { href: "/medications/orforglipron", label: "Orforglipron (Foundayo) — the GLP-1 pill" },
       { href: "/medications/retatrutide", label: "Retatrutide (investigational)" },
       { href: "/medications/liraglutide", label: "Liraglutide (Saxenda)" },
       { href: "/medications/compounded-glp1", label: "Compounded GLP-1 explained" },

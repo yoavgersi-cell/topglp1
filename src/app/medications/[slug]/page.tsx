@@ -11,6 +11,7 @@ import { MedicalDisclaimer } from "@/components/medical-disclaimer";
 import { MedicalSources } from "@/components/medical-sources";
 import { Faq } from "@/components/faq";
 import { ProviderCard } from "@/components/provider-card";
+import { DataChart } from "@/components/data-chart";
 import { ArticleLayout, AsideCard, OnThisPage } from "@/components/article-layout";
 import { CONTENT_REVIEWED } from "@/lib/site";
 import { pageMetadata, articleSchema, faqSchema, breadcrumbSchema } from "@/lib/seo";
@@ -229,6 +230,7 @@ export default async function MedicationPage({ params }: { params: Promise<{ slu
             </div>
           ))}
         </div>
+        {med.chart && <DataChart block={med.chart} />}
       </section>
 
       {/* Dosing */}
