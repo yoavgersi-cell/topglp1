@@ -383,6 +383,22 @@ export const PILLAR_SECTIONS: GuideSection[] = [
         ],
       },
       {
+        type: "chart",
+        title: "Average weight loss by approved GLP-1 (pivotal trials)",
+        caption:
+          "Mean body-weight reduction at the top dose in each FDA-approved drug's pivotal obesity trial: tirzepatide 15 mg over 72 weeks (SURMOUNT-1), semaglutide 2.4 mg over 68 weeks (STEP 1), liraglutide 3.0 mg over 56 weeks (SCALE). These are averages from separate trials, not a head-to-head — individual results scatter widely above and below. Investigational retatrutide (~24% in phase 2) is not shown here because it is not approved or available.",
+        unit: "%",
+        max: 24,
+        groups: ["Mean weight loss at top dose"],
+        rows: [
+          { label: "Tirzepatide", values: [21] },
+          { label: "Semaglutide", values: [15] },
+          { label: "Liraglutide", values: [8] },
+        ],
+        alt:
+          "Bar chart of average weight loss at the top dose in each approved GLP-1's pivotal obesity trial: tirzepatide about 21% (SURMOUNT-1), semaglutide about 15% (STEP 1), and liraglutide about 8% (SCALE). Tirzepatide produced the largest average weight loss of the three approved drugs, roughly double liraglutide's.",
+      },
+      {
         type: "h3",
         text: "What \"average\" hides",
       },
